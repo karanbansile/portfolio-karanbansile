@@ -9,7 +9,7 @@ I enjoy building responsive and user-friendly web applications and solving real-
 
 ## 🚀 Live Website
 
-🔗 https://karanbansile.github.io/karan-bansile-portfolio/
+🔗 https://portfolio-karanbansile.vercel.app/
 
 
 
