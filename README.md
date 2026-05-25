@@ -2,7 +2,7 @@
 
 ## 👨‍💻 About Me
 
-I am a passionate Third-year B.Tech (Information Technology) student with skills in Java, Web Development, and SQL.
+I am a passionate Final-year B.Tech (Information Technology) student with skills in Java, Web Development, and SQL.
 I enjoy building responsive and user-friendly web applications and solving real-world problems.
 
 
